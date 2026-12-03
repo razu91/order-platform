@@ -76,9 +76,9 @@ Reliability improvements will include idempotent event processing, retry policie
 - [x] PostgreSQL container configuration with Docker Compose
 - [x] Database connection configuration
 - [x] `GET /health` endpoint with database connectivity verification
-- [ ] Orders database migration
-- [ ] `POST /orders` endpoint and order persistence
-- [ ] RabbitMQ event publishing and consumption
+- [x] Orders database migration
+- [x] `POST /orders` endpoint and order persistence
+- [x] RabbitMQ event publishing and consumption
 - [ ] Inventory Service
 - [ ] Notifications Service
 - [ ] Automated tests and GitHub Actions
